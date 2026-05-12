@@ -7,7 +7,7 @@
   },
   "dependencies": {
     "@google/genai": "...",
-    "dotenv": "...",
+    "dotenv": "file:...",
     "express": "..."
   }
 }
