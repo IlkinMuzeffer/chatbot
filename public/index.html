@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mənim Chatbotum</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="chat-container">
+    <div id="chat-header">
+      <div class="avatar">🤖</div>
+      <div class="info">
+        <h3>AI Köməkçi</h3>
+        <p>Həmişə aktiv</p>
+      </div>
+      <select id="lang-select">
+        <option value="az">🇦🇿 AZ</option>
+        <option value="en">🇬🇧 EN</option>
+        <option value="ru">🇷🇺 RU</option>
+      </select>
+      <div id="online-dot"></div>
+    </div>
+    <div id="messages"></div>
+    <div id="input-area">
+      <input type="text" id="user-input" placeholder="Mesajını yaz...">
+      <button id="send-btn">➤</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
